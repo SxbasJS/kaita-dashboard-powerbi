@@ -1,6 +1,6 @@
 # 📊 Dashboard Financiero KAITA
 
-**Impacto de la implementación de un Dashboard de Indicadores en la eficiencia del análisis financiero de la MYPE peruana KAITA, Perú, 2025**
+**Impacto de la implementación de un Dashboard de Indicadores en la eficiencia del análisis financiero de la MYPE peruana KAITA
 
 Proyecto final del curso **Inteligencia de Negocios** Dashboard en Power BI que centraliza ventas, costos y márgenes de KAITA, una MYPE peruana de alimentos orgánicos.
 
