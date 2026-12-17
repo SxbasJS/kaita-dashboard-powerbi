@@ -1,0 +1,7 @@
+# Power BI - archivos locales que no se deben versionar
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.abf
+# Sistema
+.DS_Store
+Thumbs.db
