@@ -10,16 +10,6 @@ Proyecto final del curso **Inteligencia de Negocios** (UTP, Ciclo VIII). Dashboa
 
 Reemplazar los reportes manuales en Excel por un dashboard interactivo para analizar ventas, costos, gastos logísticos y márgenes de utilidad.
 
-## 🖼️ Vista del dashboard
-
-| Portada | Tiempo / Tendencia |
-|---|---|
-| ![Portada](img/portada.png) | ![Tiempo](img/tiempo.png) |
-
-| Productos | Clientes |
-|---|---|
-| ![Productos](img/productos.png) | ![Clientes](img/clientes.png) |
-
 ## 📑 Páginas del dashboard
 
 | Página | Qué muestra |
@@ -84,19 +74,11 @@ erDiagram
 ```
 ├── KAITA_Dashboard.pbix      # dashboard de Power BI
 ├── data/KAITA_DATASET.xlsx   # dataset simulado
-├── img/                      # capturas del dashboard
 └── README.md
 ```
 
 ## 🛠️ Tecnologías
 
 Power BI Desktop · DAX · Power Query · Power Pivot · Excel
-
-## 👥 Autores
-
-- Sergio André Chiquinta Veramendi
-- Oscar Manuel Chocce Calderón
-- Johnny Fabrizio Gutierrez Ruiton
-- Sebastian Matias Palacios Valencia
 
 **Asesor:** Mag. Marcos Teodoro Yerren Huima · **Universidad Tecnológica del Perú** · Lima, diciembre 2025
