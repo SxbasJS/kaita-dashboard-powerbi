@@ -80,5 +80,3 @@ erDiagram
 ## 🛠️ Tecnologías
 
 Power BI Desktop · DAX · Power Query · Power Pivot · Excel
-
-**Asesor:** Mag. Marcos Teodoro Yerren Huima · **Universidad Tecnológica del Perú** · Lima, diciembre 2025
