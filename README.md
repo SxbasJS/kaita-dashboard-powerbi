@@ -10,6 +10,24 @@ Proyecto final del curso **Inteligencia de Negocios** Dashboard en Power BI que 
 
 Reemplazar los reportes manuales en Excel por un dashboard interactivo para analizar ventas, costos, gastos logísticos y márgenes de utilidad.
 
+## 🖼️ Vista del dashboard
+
+| Portada | Tiempo / Tendencia |
+|---|---|
+| ![Portada](<img width="825" height="340" alt="image" src="https://github.com/user-attachments/assets/03b2fbc8-04fc-4dda-8988-b14b26774320" />
+) | ![Tiempo](<img width="806" height="455" alt="image" src="https://github.com/user-attachments/assets/c7b8b9ba-12a9-4a71-b65b-7f2310e670d1" />
+) |
+| Productos | Clientes |
+|---|---|
+| ![Productos](<img width="839" height="478" alt="image" src="https://github.com/user-attachments/assets/352dd87d-3dc4-48cc-b293-3fb279ae3676" />
+) | ![Clientes](<img width="761" height="469" alt="image" src="https://github.com/user-attachments/assets/ecb7f700-bbfe-4e45-b3da-f45bfb4b6af8" />
+) |
+| Proveedores/Costos | Detalles |
+|---|---|
+| ![Proveedores/Costos](<img width="845" height="485" alt="image" src="https://github.com/user-attachments/assets/721dbc23-fe1d-41f6-bbc0-27cd93a6a90f" />
+) | ![Detalles](<img width="847" height="477" alt="image" src="https://github.com/user-attachments/assets/3af7e602-cccb-47bf-a368-945c9a6c23c3" />
+) |
+
 ## 📑 Páginas del dashboard
 
 | Página | Qué muestra |
@@ -80,3 +98,4 @@ erDiagram
 ## 🛠️ Tecnologías
 
 Power BI Desktop · DAX · Power Query · Power Pivot · Excel
+
